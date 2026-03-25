@@ -36,6 +36,8 @@
 Проект полностью контейнеризирован. Сборка и запуск всех сервисов (App, Postgres, Redis, Alembic) одной командой:
 
 ```bash
+git clone https://github.com/lasthero24102001/HardSkills
+cd Training
 pip install -r requirements.txt
 docker-compose up --build
 uvicorn main:app --reload
